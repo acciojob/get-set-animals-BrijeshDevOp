@@ -4,7 +4,7 @@ class Animal {
 		this.species = species;
 	}
 
-	get Getter(){
+	get species(){
 		return this.species;
 	}
 
